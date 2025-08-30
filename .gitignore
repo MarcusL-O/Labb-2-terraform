@@ -1,0 +1,26 @@
+# Lokala Terraform-filer
+.terraform/
+.terraform.lock.hcl
+terraform.tfstate
+terraform.tfstate.backup
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Om du använder variabler i filer
+*.tfvars
+*.tfvars.json
+
+# Om du kör planer lokalt
+*.plan
+
+# Eventuella loggar
+*.log
+
+# VS Code och Windows
+.vscode/
+*.code-workspace
+Thumbs.db
+Desktop.ini
